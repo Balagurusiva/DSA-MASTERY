@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Your personal progress (back it up from Settings, or remove these lines to version it)
+data/*.db
+data/backups/*.db
